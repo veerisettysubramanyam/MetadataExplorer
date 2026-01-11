@@ -6,6 +6,18 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		18B702282F13D6CB00B607D0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B702252F13D6CB00B607D0 /* ContentView.swift */; };
+		18B702292F13D6CB00B607D0 /* MetadataExplorerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B702262F13D6CB00B607D0 /* MetadataExplorerApp.swift */; };
+		18B7022A2F13D6CB00B607D0 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 18B702222F13D6CB00B607D0 /* Preview Assets.xcassets */; };
+		18B7022B2F13D6CB00B607D0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 18B702242F13D6CB00B607D0 /* Assets.xcassets */; };
+		18B702312F13D79700B607D0 /* VideoMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B702302F13D79700B607D0 /* VideoMetadata.swift */; };
+		18B702332F13D81100B607D0 /* MetadataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B702322F13D81100B607D0 /* MetadataService.swift */; };
+		18B702352F13D82F00B607D0 /* MetadataViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B702342F13D82F00B607D0 /* MetadataViewModel.swift */; };
+		18B702372F13D85000B607D0 /* VideoSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B702362F13D85000B607D0 /* VideoSearchView.swift */; };
+		18B702392F13D86B00B607D0 /* VideoMetadataView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B702382F13D86B00B607D0 /* VideoMetadataView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		18B702002F13D61800B607D0 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,14 +39,18 @@
 		18B701EF2F13D61700B607D0 /* MetadataExplorer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MetadataExplorer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		18B701FF2F13D61800B607D0 /* MetadataExplorerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MetadataExplorerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		18B702092F13D61800B607D0 /* MetadataExplorerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MetadataExplorerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		18B702222F13D6CB00B607D0 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		18B702242F13D6CB00B607D0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		18B702252F13D6CB00B607D0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		18B702262F13D6CB00B607D0 /* MetadataExplorerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetadataExplorerApp.swift; sourceTree = "<group>"; };
+		18B702302F13D79700B607D0 /* VideoMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoMetadata.swift; sourceTree = "<group>"; };
+		18B702322F13D81100B607D0 /* MetadataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetadataService.swift; sourceTree = "<group>"; };
+		18B702342F13D82F00B607D0 /* MetadataViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetadataViewModel.swift; sourceTree = "<group>"; };
+		18B702362F13D85000B607D0 /* VideoSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoSearchView.swift; sourceTree = "<group>"; };
+		18B702382F13D86B00B607D0 /* VideoMetadataView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoMetadataView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		18B701F12F13D61700B607D0 /* MetadataExplorer */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MetadataExplorer;
-			sourceTree = "<group>";
-		};
 		18B702022F13D61800B607D0 /* MetadataExplorerTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MetadataExplorerTests;
@@ -75,7 +91,7 @@
 		18B701E62F13D61600B607D0 = {
 			isa = PBXGroup;
 			children = (
-				18B701F12F13D61700B607D0 /* MetadataExplorer */,
+				18B702272F13D6CB00B607D0 /* MetadataExplorer */,
 				18B702022F13D61800B607D0 /* MetadataExplorerTests */,
 				18B7020C2F13D61800B607D0 /* MetadataExplorerUITests */,
 				18B701F02F13D61700B607D0 /* Products */,
@@ -92,6 +108,62 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		18B702232F13D6CB00B607D0 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				18B702222F13D6CB00B607D0 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		18B702272F13D6CB00B607D0 /* MetadataExplorer */ = {
+			isa = PBXGroup;
+			children = (
+				18B7022F2F13D6E100B607D0 /* Utilities */,
+				18B7022E2F13D6DB00B607D0 /* Views */,
+				18B7022D2F13D6D400B607D0 /* ViewModels */,
+				18B7022C2F13D6CF00B607D0 /* Models */,
+				18B702232F13D6CB00B607D0 /* Preview Content */,
+				18B702242F13D6CB00B607D0 /* Assets.xcassets */,
+				18B702252F13D6CB00B607D0 /* ContentView.swift */,
+				18B702262F13D6CB00B607D0 /* MetadataExplorerApp.swift */,
+			);
+			path = MetadataExplorer;
+			sourceTree = "<group>";
+		};
+		18B7022C2F13D6CF00B607D0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				18B702302F13D79700B607D0 /* VideoMetadata.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		18B7022D2F13D6D400B607D0 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				18B702342F13D82F00B607D0 /* MetadataViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		18B7022E2F13D6DB00B607D0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				18B702362F13D85000B607D0 /* VideoSearchView.swift */,
+				18B702382F13D86B00B607D0 /* VideoMetadataView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		18B7022F2F13D6E100B607D0 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				18B702322F13D81100B607D0 /* MetadataService.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -106,9 +178,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				18B701F12F13D61700B607D0 /* MetadataExplorer */,
 			);
 			name = MetadataExplorer;
 			packageProductDependencies = (
@@ -212,6 +281,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				18B7022A2F13D6CB00B607D0 /* Preview Assets.xcassets in Resources */,
+				18B7022B2F13D6CB00B607D0 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +307,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				18B702312F13D79700B607D0 /* VideoMetadata.swift in Sources */,
+				18B702282F13D6CB00B607D0 /* ContentView.swift in Sources */,
+				18B702372F13D85000B607D0 /* VideoSearchView.swift in Sources */,
+				18B702332F13D81100B607D0 /* MetadataService.swift in Sources */,
+				18B702352F13D82F00B607D0 /* MetadataViewModel.swift in Sources */,
+				18B702392F13D86B00B607D0 /* VideoMetadataView.swift in Sources */,
+				18B702292F13D6CB00B607D0 /* MetadataExplorerApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -11,7 +11,7 @@ import SwiftUI
 struct MetadataExplorerApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            VideoSearchView()
         }
     }
 }
